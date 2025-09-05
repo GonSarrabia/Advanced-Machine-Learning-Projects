@@ -1,0 +1,11 @@
+import torch
+
+TRAIN_SIZE = 20000
+BATCH_SIZE = 64
+NUMBER_OF_EPOCH = 30
+LEARNING_RATE = 1e-3
+LEARNING_RATE_LATENT_OPTIMIZED = 0.01
+LATENT_DIMENSION = 200
+STD_P = 0.4
+SPECIAL_EPOCHS = [1, 5, 10, 20, 30]
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
